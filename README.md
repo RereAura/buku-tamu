@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Buku Tamu Kampus
 
 ## Identitas
@@ -42,3 +43,6 @@ Catat gejala, penyebab, perubahan kode, dan hasil uji ulang setelah menemukan ma
 ## Luaran akhir
 Tautan repository: isi tautan GitHub setelah diunggah.  
 Tautan video: isi tautan video demonstrasi jika diminta.
+=======
+# buku-tamu
+>>>>>>> cffa62b756a9e34844c000b4a7ed0b41cbd0a9a2
