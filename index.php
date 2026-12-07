@@ -11,15 +11,15 @@
   <h1>Buku Tamu Kampus</h1>
   <p>Silakan isi nama, email, dan pesan. Semua kolom wajib diisi.</p>
 
-  <form action="proses.php" method="post" novalidate>
+  <form action="proses.php" method="post">
     <label for="nama">Nama</label>
-    <input id="nama" name="nama" type="text" required maxlength="80">
+    <input id="nama" name="nama" type="text" maxlength="80" required>
 
     <label for="email">Email</label>
-    <input id="email" name="email" type="email" required maxlength="120">
+    <input id="email" name="email" type="email" maxlength="120" required>
 
     <label for="pesan">Pesan (maksimal 500 karakter)</label>
-    <textarea id="pesan" name="pesan" rows="5" required maxlength="500"></textarea>
+    <textarea id="pesan" name="pesan" rows="5" maxlength="500" required></textarea>
 
     <button type="submit">Kirim</button>
   </form>
